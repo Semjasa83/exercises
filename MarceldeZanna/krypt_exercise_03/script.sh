@@ -18,3 +18,4 @@ else
   echo "Fehler beim Backup" >&2
   exit 1
 fi
+
